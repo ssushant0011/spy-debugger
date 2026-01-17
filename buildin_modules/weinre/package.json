@@ -21,9 +21,9 @@
     },
   "dependencies":
     {
-      "express":       "2.5.x",
+      "express":       "5.2.x",
       "nopt":          "3.0.x",
-      "underscore":    "1.7.x"
+      "underscore":    "1.13.x"
     },
   "devDependencies":
     {
